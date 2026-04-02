@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.env
+*.pkl
+
+# Data (don't commit your PDFs or vector DB)
+backend/data/chroma/
+backend/data/docs/
+backend/data/bm25_index.pkl
+
+# Node
+node_modules/
+build/
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
