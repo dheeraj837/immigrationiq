@@ -3,6 +3,6 @@
   "outputDirectory": "build",
   "framework": "create-react-app",
   "env": {
-    "REACT_APP_API_URL": "https://your-render-backend-url.onrender.com/api"
+    "REACT_APP_API_URL": "https://immigrationiq.onrender.com/api"
   }
 }
